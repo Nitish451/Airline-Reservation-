@@ -102,5 +102,5 @@ DTO | Clean API data transfer between frontend and backend
 - Loyalty & reward system  
 
 ## 🧑‍💻 Author
-Developed by Vipul Singh  
-Airline Reservation System – 2025
+Developed Nitish kumar 
+Airline Reservation System – 2026
